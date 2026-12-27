@@ -1,0 +1,40 @@
+# opencode / Node modules
+.opencode/node_modules/
+package-lock.json
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# QGIS / GIS caches & temporary files
+*.qgs~
+*.qgz~
+*.lock
+*.bak
+*-wal
+*-shm
+.qgis2/
+.local/share/QGIS/
